@@ -13,8 +13,10 @@ let tasks = [
   { id: 1, title: 'Learn Docker basics', completed: false, createdAt: new Date().toISOString() },
   { id: 2, title: 'Write a Dockerfile', completed: false, createdAt: new Date().toISOString() },
   { id: 3, title: 'Run this app in a container', completed: false, createdAt: new Date().toISOString() },
+  { id: 4, title: 'Push this app to Docker Hub', completed: false, createdAt: new Date().toISOString() },
+  { id: 5, title: 'Deploy this app to Kubernetes', completed: false, createdAt: new Date().toISOString() },
 ];
-let nextId = 4;
+let nextId = 6;
 
 // GET /api/tasks — list all tasks
 app.get('/api/tasks', (req, res) => {
